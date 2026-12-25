@@ -1,35 +1,27 @@
 <div align="center">
-  <h1>Hey there, I'm Prit Deshbhratar!</h1>
-  <p><b>Web Developer & Python Enthusiast | Building cool projects & learning every day</b></p>
-
-  <a href="mailto:preetdeshbhratar34@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=IdleAgent&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+  <!-- Anime Banner Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Prit%20Deshbhratar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=「%20IdleAgent%20•%20Web%20Dev%20•%20CP%20•%20AI%20」&descAlignY=60&descSize=18" width="100%"/>
 </div>
+
+<div align="center">
+  <!-- Typing SVG -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&lines=Building+full-stack+web+apps+%E2%9A%A1;Grinding+C%2B%2B+on+Codeforces+%26+LeetCode;Exploring+AI+%26+Python+automation+%F0%9F%A4%96;Leveling+up+one+commit+at+a+time" alt="Typing SVG" />
+</div>
+
+<p align="center">
+  <a href="mailto:preetdeshbhratar34@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-1a1b27?style=for-the-badge&logo=gmail&logoColor=bb9af7" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=IdleAgent&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" />
+</p>
 
 ---
 
-### About Me
-- Building web apps like **Spotify-Clone** & **xora-landing-page**
-- Automating & exploring AI/Python with **StudyBot**
-- Always sharpening my skills on **Codeforces** & **LeetCode**
-- Reach me at: **preetdeshbhratar34@gmail.com**
-
-### Tech Stack
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
-
-### GitHub Stats
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=IdleAgent&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IdleAgent&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IdleAgent&theme=tokyonight" />
-</div>
+### 「 𝗔𝗯𝗼𝘂𝘁 𝗠𝗲 」
+```yaml
+name: "Prit Deshbhratar"
+alias: "IdleAgent"
+role: "Computer Science Undergrad & Developer"
+location: "India 🇮🇳"
+currently_building: ["xora-landing-page", "StudyBot", "Spotify-Clone"]
+side_quests: ["Competitive Programming (C++)", "Full-Stack Web Dev", "AI / Python"]
